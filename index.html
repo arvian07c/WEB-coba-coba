@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasir Toko Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Aplikasi Kasir</h1>
+
+        <div class="card">
+            <h3>Tambah Produk</h3>
+            <input type="text" id="namaProduk" placeholder="Nama Produk (misal: Roti)">
+            <input type="number" id="hargaProduk" placeholder="Harga (misal: 5000)">
+            <input type="number" id="stokProduk" placeholder="Stok awal (misal: 20)">
+            <button onclick="tambahProduk()">Simpan Produk</button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Daftar Barang</h3>
+                <div id="daftarProduk"></div>
+            </div>
+
+            <div class="card">
+                <h3>Keranjang Belanja</h3>
+                <ul id="keranjang"></ul>
+                <p><strong>Total: Rp <span id="totalHarga">0</span></strong></p>
+                
+                <input type="number" id="uangBayar" placeholder="Uang Diterima (Rp)">
+                <button onclick="prosesBayar()" class="btn-bayar">Bayar & Cetak</button>
+                <p id="infoKembalian"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
